@@ -183,5 +183,4 @@ The "Workspace" column is used for customer matching in RepairShopr.
 - For recurring monthly runs, create a scheduled task or cron job that calls the script with your preferred arguments
 
 ## License
-
-[Your license here]
+MIT
